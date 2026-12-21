@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Explosive Colorful UI",
+    "description": "Explosive effects for the send button, the add-file/command button and the agent-team switch: long-press, burst, fly apart, reassemble.",
+    "detail": "docs/DETAIL.md"
+  },
+  "label": "Agent team",
+  "on": "On",
+  "off": "Off",
+  "enabled": "Agent team is on",
+  "disabled": "Agent team is off",
+  "failed": "Could not switch the agent team: {message}",
+  "unavailable": "This session cannot switch the agent team"
+}

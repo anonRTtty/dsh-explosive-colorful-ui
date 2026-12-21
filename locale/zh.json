@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "会爆炸的彩色UI",
+    "description": "发送按钮、添加文件/调用指令按钮与智能体团队开关：长按震动蓄力、松手炸开、碎片飞散再拼回原状。",
+    "detail": "docs/DETAIL.md"
+  },
+  "label": "智能体团队协作",
+  "on": "开",
+  "off": "关",
+  "enabled": "智能体团队协作已开启",
+  "disabled": "智能体团队协作已关闭",
+  "failed": "切换智能体团队协作失败：{message}",
+  "unavailable": "当前会话不能切换智能体团队协作"
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Explosive Colorful UI">
+  <defs>
+    <linearGradient id="att-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b7cff"/>
+      <stop offset="1" stop-color="#22c07a"/>
+    </linearGradient>
+    <linearGradient id="att-pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#att-bg)"/>
+  <g fill="#ffffff">
+    <circle cx="25" cy="23" r="6"/>
+    <path d="M14 40c0-6.1 4.9-11 11-11s11 4.9 11 11v2H14z" opacity="0.95"/>
+  </g>
+  <g fill="#ffffff" opacity="0.62">
+    <circle cx="41" cy="25" r="4.6"/>
+    <path d="M33 41c0-4.7 3.8-8.5 8.5-8.5S50 36.3 50 41v1H33z"/>
+  </g>
+  <g>
+    <rect x="14" y="47" width="36" height="9" rx="4.5" fill="url(#att-pill)"/>
+    <circle cx="45.5" cy="51.5" r="3.5" fill="#22c07a"/>
+  </g>
+</svg>
